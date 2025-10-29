@@ -1,0 +1,16 @@
+$bgColor: blue;
+$textColor: red;
+
+html {
+    font-family: Roboto-SemiBold;
+}
+
+.box {
+    background-color: $bgColor;
+    &__sub-title {
+        color: $textColor;
+        display: block;
+       height: 400px;
+       background: url("../images/webpack.png") no-repeat;
+    }
+}
